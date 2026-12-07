@@ -1,0 +1,21 @@
+{
+  "name": "lite-torrent",
+  "version": "1.0.0",
+  "description": "Lightweight web torrent downloader",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0",
+    "parse-torrent": "^11.0.24",
+    "webtorrent": "^3.0.21",
+    "zip-stream": "^7.0.5"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
